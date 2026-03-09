@@ -1,0 +1,14 @@
+ID,TYPE,COMMIT#,STATUS,DESCRIPTION,REPORTER,ASSIGNEE,DUE,CREATED,RESOLVED,NOTES
+1,task,ed85ec9,closed,Phase I:Task 1'2'3 "creating skeleton files",,Soe Kaythi,11-Nov,11-Nov,12-Nov,
+2,task,b29c3f8,closed,Phase I:Task 4 "encapsulation of struct",,Soe Kaythi,11-Nov,12-Nov,12-Nov,There's compiler error because of trying to access private members from outside their class.
+3,task,0b4a60e,closed,Phase I:Task 5 & 6,,Shemar Harris,13-Nov,13-Nov,13-Nov,Added iterator functionality to doubly linked list class. Also added duplicate() method to create a deep copy of the list.
+4,task,5d38950,closed,Phase I task 7 8 & 9,,Ahmad Karim,14-Nov,13-Nov,14-Nov,Phase I completed.
+5,task,abf316a,closed,Phase II:Task 1'2'3'4a "Implementation of flight data type with member functions",,Soe Kaythi,17-Nov,16-Nov,17-Nov,
+6,task,32973bf,closed,Phase II:Task 4b '5'6,,Shemar Harris,19-Nov,18-Nov,19-Nov,
+7,task,bea16bc,closed,Phase II task 7 8 & 9,,Ahmad Karim,19-Nov,20-Nov,20-Nov,Phase II completed
+8,task,5442604,closed,Phase III: Task 1'2'3'4,,Shemar Harris,22-Nov,22-Nov,22-Nov,
+9,task,46ac740,closed,Phase III: Task 5 & 6,,Ahmad Karim,23-Nov,24-Nov,24-Nov,Phase II persone 2 task completed
+10,task,059dd44,closed,Phase III: Task 6(reverse function)' 7,,Soe Kaythi,25-Nov,25-Nov,25-Nov,
+11,bug,29a7d94,closed,Phase I: Implementation error,Soe Kaythi,Soe Kaythi,25-Nov,25-Nov,25-Nov,
+12,task,2e47c9a,closed,Phase III Comments Deleted,,Ahmad Karim,25-Nov,25-Nov,25-Nov,
+13,test,,closed,Final Testing and clean up the code,,Soe Kaythi,25-Nov,25-Nov,25-Nov,

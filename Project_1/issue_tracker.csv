@@ -1,0 +1,18 @@
+ID,TYPE,COMMIT #,STATUS,DESCRIPTION,REPORTER,ASSIGNEE,DUE,CREATED,RESOLVED,NOTES
+1,task,e3c8765,closed,Phase I: Task 2 & 3"creating skeleton files",,Soe Kaythi,21-Oct,21-Oct,21-Oct,
+2,task,ae5ba63,closed,Phase I: Task 4,,Soe Kaythi,22-Oct,22-Oct,22-Oct,
+3,task,52fecd5,closed,Phase I: Task 5 "Implement core member functions (constructor, destructor, empty, size, maxSize) for charArray",,Ahmad Adil Karim,22-Oct,23-Oct,23-Oct,
+4,task,de9f81a,closed,Phase I: Task 5(Part 2),,Soe Kayhi,24-Oct,24-Oct,24-Oct,
+5,task,bd5a0c5,closed,Phase I: Task 6 & 7,,Shemar Harris,26-Oct,26-Oct,26-Oct,
+6,task,dc87abc,closed,Phase II: Task 1 & 2,,Soe Kaythi,27-Oct,27-Oct,27-Oct,
+7,issue,65d6009,closed,Phase I: Task 6-implentation is not up to the group instructions,Soe Kaythi,Shemar Harris,28-Oct,28-Oct,28-Oct,filename=data and function name is 'read'.  
+8,task,a09a79e,closed,phase II: Task 3a,,Shemar Harris,29-Oct,29-0ct,29-Oct,,
+9,task,93358ac,closed,phase II: Task 3b & 3c"resize, pop_back, insert, erase",,Ahmad Adil Karim,30-Oct,28-Oct,30-Oct,
+10,issue,6a3129a,closed,Phase I task 7 "incomplete.",Ahmad Karim,Shemar Harris,,30-Oct,30-Oct,In the driver file functions needs to be called.
+11,issue,772a78b,closed,Phase 1 task 7 issue follow up,,Shemar Harris,26-Oct,26-Oct,01-Nov,The functions have been called in the driver file.
+12,task,adfcfde,closed,Phase II: Task 4,,Soe Kaythi,1-Nov,31-Oct,1-Nov,Complete
+13,task,743fa43,closed,Phase III: Task 1 & 2,,Shemar Harris,2-Nov,2-Nov,2-Nov,Complete
+14,task,06026bf,closed,Phase III: Task 3,,Soe Kaythi,4-Nov,3-Nov,5-Nov,
+15,task,10f2644,closed,Phase III: Task 4,, Ahmad Karim,4-Nov,5-Nov,5-Nov,
+16,test,,closed,Final Project testing: "delete unnecessary comments and space",,6-Nov,6-Nov,6-Nov,,
+

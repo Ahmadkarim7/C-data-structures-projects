@@ -1,0 +1,11 @@
+ID,TYPE,COMMIT#,STATUS,DESCRIPTION,REPORTER,ASSIGNEE,DUE,CREATED,RESOLVED,NOTES
+1,task,acea3ce,closed,Phase I:Task 1'2'3'4a,,Shemar Harris,02-Dec,02-Dec,02-Dec,
+2,task,de99492,closed,Phase I: Task 4b to 6C,,Ahmad Karim,02-Dec,02-Dec,02-Dec,
+3,task,de158ba,closed,Phase I: Task 7'8'9,,Soe Kaythi,05-Dec,05-Dec,05-Dec,
+4,task,de158ba,closed,Phase II: Task 1 implemented 8 functions,,Ahmad Karim,05-Dec,06-Dec,06-Dec,
+5,task,bba43ba,closed,Phase II: Task 1b'2'3',,Shemar Harris,06-Dec,06-Dec,07-Dec,
+6,task,5f38146,closed,Phase II: Task 4'5'6,,Soe Kaythi,07-Dec,07-Dec,08-Dec,
+7,issue,2955396,closed,Phase II: Implement driver_phase2.cpp,Soe Kaythi,Soe Kaythi,09-Dec,09-Dec,09-Dec,Refactored driver_phase2.cpp to follow vector traversal template patterns
+8,task,,open,Phase III: Task 1a'b'c,,Shemar Harris,09-Dec,09-Dec,09-Dec,
+9,task,45c568e,closed,Phase III: Task 2a 2b 2c,,Ahmad Karim,09-Dec,10-Dec,10-Dec,
+10,task,,closed,Phase III: Task 3a'b'c' & Testing,,Soe Kaythi,11-Dec,11-Dec,11-Dec,
